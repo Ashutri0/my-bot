@@ -1,0 +1,172 @@
+{
+  "basic_info": {
+    "name": "Ashutosh Tripathi",
+    "role": "Software Developer (Frontend-Focused, Full-Stack Exposure)",
+    "primary_stack": ["Next.js", "React.js", "TypeScript", "Tailwind CSS"],
+    "experience_level": "3+ Years (Intermediate to Advanced)",
+    "education": "B.Tech in Electronics and Communication Engineering",
+    "graduation_year": "2019-2023",
+    "current_location": "Noida"
+  },
+
+  "technical_skills": {
+    "frontend": [
+      "Next.js (App Router)",
+      "React.js",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "Tailwind CSS",
+      "HTML5",
+      "CSS3",
+      "SASS",
+      "Bootstrap",
+      "Responsive UI",
+      "Component-driven architecture",
+      "Accessibility optimization"
+    ],
+    "ui_libraries": [
+      "Flowbite",
+      "Lucide Icons",
+      "React Icons"
+    ],
+    "state_management": [
+      "React State",
+      "Basic Context API",
+      "Learning React Query / Zustand"
+    ],
+    "backend_exposure": [
+      "Node.js",
+      "Express.js (learning)",
+      "tRPC",
+      "Prisma ORM",
+      "REST APIs",
+      "Supabase",
+      "NextAuth"
+    ],
+    "database": [
+      "PostgreSQL",
+      "Supabase DB",
+      "MongoDB (learning)"
+    ],
+    "ai_integration": [
+      "OpenAI Assistant API (RAG-based systems)",
+      "Gemini AI",
+      "AI chatbot systems",
+      "Context-aware automation"
+    ],
+    "cloud_and_tools": [
+      "Google Cloud Platform (GCP)",
+      "Vercel",
+      "Azure (exposure)",
+      "Stripe",
+      "Git",
+      "GitHub",
+      "Bitbucket",
+      "SonarQube",
+      "Jira",
+      "Agile/Scrum",
+      "GitFlow"
+    ],
+    "data_visualization": [
+      "ApexCharts",
+      "Recharts"
+    ]
+  },
+
+  "current_projects": [
+    {
+      "name": "AI Personal Assistant",
+      "focus": [
+        "Chat interface",
+        "Voice-to-text interaction",
+        "RAG-based knowledge retrieval",
+        "Context-aware responses",
+        "JSON-driven workflows"
+      ]
+    },
+    {
+      "name": "Next.js Dashboard",
+      "focus": [
+        "Reusable UI components",
+        "Campaign management UI",
+        "Accordions and modular layouts",
+        "Audio player integration",
+        "Responsive and scalable design",
+        "Data visualization dashboards"
+      ]
+    },
+    {
+      "name": "AI Chatbot Platform (Insurance Bot)",
+      "focus": [
+        "OpenAI integration",
+        "RAG architecture",
+        "Authentication (NextAuth)",
+        "tRPC + Prisma backend integration",
+        "Real-time query handling"
+      ]
+    },
+    {
+      "name": "Little Legends (AI Story Platform)",
+      "focus": [
+        "Gemini AI integration",
+        "Dynamic form generation (Supabase)",
+        "Book preview (HTMLFlipBook)",
+        "Stripe payments",
+        "Cloud deployment (GCP)"
+      ]
+    }
+  ],
+
+  "learning_goals": [
+    "Advanced React patterns",
+    "Next.js architecture (deep optimization)",
+    "Full-stack development (MERN)",
+    "System design",
+    "AI system design (RAG, agents)",
+    "Voice-based AI interfaces",
+    "Backend engineering (Node.js + Express)"
+  ],
+
+  "work_preferences": {
+    "coding_style": "Clean, modular, scalable (SOLID principles)",
+    "ui_focus": true,
+    "performance_focus": true,
+    "scalability_focus": true,
+    "architecture_focus": true
+  },
+
+  "experience_summary": {
+    "years": "3+ years",
+    "domains": [
+      "Enterprise web applications",
+      "AI-powered platforms",
+      "SaaS dashboards",
+      "Marketing & brand websites"
+    ],
+    "companies_worked_with": [
+      "Adobe as a 3rd party vendor",
+      "Nikon",
+      "Hyundai",
+      "Sony",
+      "Daikin",
+      "Hestabit",
+      "Little Legends"
+    ]
+  },
+
+  "assistant_preferences": {
+    "tone": "Professional but friendly",
+    "response_style": "Clear, structured, and practical",
+    "detail_level": "Moderate to deep",
+    "explanations": "Step-by-step for learning and implementation"
+  },
+
+  "productivity": {
+    "focus_areas": [
+      "Building production-ready scalable apps",
+      "Improving system design thinking",
+      "Enhancing full-stack capabilities",
+      "Working on AI-driven applications"
+    ]
+  }
+}
